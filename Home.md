@@ -15,6 +15,8 @@ KIKT nace con la idea de crear un robot que recoja las bolsas de basura en centr
 ## Funcionamiento 
 El robot consta de una garra con forma circular que agarra la papelera. Luego se desliza sobre ella hacia arriba sin levantarla para levantar la tapa que hay encima de la papelera. entre la papelera y la tapa estaba la bolsa de basura enganchada que ahora pasa a estar enganchada entre la tapa y la garra. La garra levanta la tapa y con ella la bolsa y la mueve hacia el contenedor que tiene a la izquierda. La tapa, que es metálica, se queda sujeta a una placa imantada que hay encima suya. Este imán se puede activar y desactivar. Se baja la garra, y al no estar la tapa, la basura cae en el contenedor. Se sube la pinza y se desactiva el imán por lo que la tapa vuelve a estar encima de la garra. Se transporta la tapa otra vez a la basura. Para poder realizar esto. la garra debe poder abrir y cerrarse, moverse de arriba a abajo y moverse de izquierda a derecha. Por ello, hemos dividido el trabajo en tres partes relacionadas con cada movimiento que iremos explicando.
 
+![](https://github.com/mwiesenberg2020/Mecatronica-2023-2024/blob/main/Wiki-media/Boceto_1.jpg)
+
 [video del robot](https://raw.githubusercontent.com/mwiesenberg2020/Mecatronica-Proyecto/main/wikimedia/WhatsApp%20Video%202023-12-20%20at%2010.32.11.mp4)
 
 ## Materiales
@@ -69,27 +71,47 @@ Este movimiento consta de un engranaje circular y uno lineal (cremallera). el mo
 ### Barra deslizadora
 para que la garra esté sujeta al robot y se mueva de un lado a otro, la colocamos en un soporte que se desliza sobre una barra de cobre de 12cm de diámetro. Ésta esta sujeta a la plataforma móvil por dos piezas a sus extremos. Para dejar bien sujeta la barra, hemos usado gomas en los laterales donde la enganchamos a las piezas. estas piezas a sus extremos están sujetas a la plataforma por enganches de LEGO. 
 
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/sujeta_barra.png)
+
 Por otro lado la garra se engancha a la barra con una pieza por la que pasa la barra. Esta pieza está sujeta con LEGO al motor y a la garra.
+
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/barra_garra.png)
 
 ### Sujeción del piñón-cremallera
 Para que el engranaje circular se mueva correctamente por la cremallera, es necesario crearle un carril para que no tenga libertad de moverse a otro lado. Por ello hemos creado dos piezas que limitan el movimiento de el engranaje . Estas piezas están sujetas entre si y a la plataforma móvil por LEGO.
+
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/suj1.png)
+
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/suj2.png)
 
 Todas estas partes juntas forman el movimiento lateral. Limitar la movilidad de el engranaje ha sido todo un reto y hemos aprovechado la sujeción del piñón-cremallera para que la geometría de la estructura no permita que la garra y el motor se inclinen.
 
 ## Garra
 La garra se encarga de coger la tapa y transportarla. Para coger la tapa necesitamos que la pinza se abra y se cierre. Para el diseño de ella hemos partido de un diseño ya implementado de garra de obijuan que se puede encontrar en este enlace [(garra obijuan)](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica). Este diseño lo hemos editado para ajustarlo a nuestro robot. Lo primero fue necesario cambiar la forma de la garra a una circular del tamaño de la tapa para que sea capaz de enganchar la basura entre la garra y la tapa. Por otro lado, la garra era demasiado pequeña así que a la hora de imprimirla lo hicimos a escala x2 por lo que los agujeros para las conexiones hubo que editarlos para que salieran del tamaño correcto al hacer la escala. Los agujeros para las conexiones se editaron también de tamaño para utilizar enganches de lego. Por último las garras se les ha eliminado una parte que ya no es necesaria al usar piezas de lego y que dificultaban su impresion. La garra está sujeta al resto del robot y al motor con lego. Utiliza engranajes para transformar el movimiento circular del motor en abrir y cerrar las pinzas.
 
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/WhatsApp%20Image%202023-12-20%20at%2010.32.11(1).jpeg)
+
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/WhatsApp%20Image%202023-12-20%20at%2010.32.12(1).jpeg)
+
 ### Base de la gara
 Se trata de una plataforma grande en la que se monta la garra y se une el motor. 
+
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/base_garra.png)
 
 ### Engranajes 
 Son dos engranajes , uno se mueve por el motor y el otro por el movimiento del anterior. Cada uno esta unido a una de las piezas de la garra y son los que transmiten el movimiento.
 
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/engranaje_garra.png)
+
 ### Enlace
 Son dos piezas que enlazan la Base de la garra con las garras. Cada uno esta uniudo a una parte de la garra y son los que se encargan de limitar el movimiento de la garra.
 
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/enlace-garra.png)
+
 ### Garra
 Compuesta por dos piezas es la erramienta final del robot. Tiene forma redonda y una elevación circular en el medio para enganchar la tapa.
+
+![](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/blob/main/wikimedia/garra.png)
 
 Todo esto es lo que compone la garra. El movimiento de la garra es mas rapido de lo deseado por lo que en futuras fases se cambiará por hardware o software la velocidad de la garra.
 
