@@ -53,3 +53,35 @@ Por otro lado la garra se engancha a la barra con una pieza por la que pasa la b
 Para que el engranaje circular se mueva correctamente por la cremallera, es necesario crearle un carril para que no tenga libertad de moverse a otro lado. Por ello hemos creado dos piezas que limitan el movimiento de el engranaje . Estas piezas están sujetas entre si y a la plataforma móvil por LEGO.
 
 Todas estas partes juntas forman el movimiento lateral. Limitar la movilidad de el engranaje ha sido todo un reto y hemos aprovechado la sujeción del piñón-cremallera para que la geometría de la estructura no permita que la garra y el motor se inclinen.
+
+## Garra
+La garra se encarga de coger la tapa y transportarla. Para coger la tapa necesitamos que la pinza se abra y se cierre. Para el diseño de ella hemos partido de un diseño ya implementado de garra de obijuan que se puede encontrar en este enlace [(garra obijuan)](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica). Este diseño lo hemos editado para ajustarlo a nuestro robot. Lo primero fue necesario cambiar la forma de la garra a una circular del tamaño de la tapa para que sea capaz de enganchar la basura entre la garra y la tapa. Por otro lado, la garra era demasiado pequeña así que a la hora de imprimirla lo hicimos a escala x2 por lo que los agujeros para las conexiones hubo que editarlos para que salieran del tamaño correcto al hacer la escala. Los agujeros para las conexiones se editaron también de tamaño para utilizar enganches de lego. Por último las garras se les ha eliminado una parte que ya no es necesaria al usar piezas de lego y que dificultaban su impresion. La garra está sujeta al resto del robot y al motor con lego. Utiliza engranajes para transformar el movimiento circular del motor en abrir y cerrar las pinzas.
+
+### Base de la gara
+Se trata de una plataforma grande en la que se monta la garra y se une el motor. 
+
+### Engranajes 
+Son dos engranajes , uno se mueve por el motor y el otro por el movimiento del anterior. Cada uno esta unido a una de las piezas de la garra y son los que transmiten el movimiento.
+
+### Enlace
+Son dos piezas que enlazan la Base de la garra con las garras. Cada uno esta uniudo a una parte de la garra y son los que se encargan de limitar el movimiento de la garra.
+
+### Garra
+Compuesta por dos piezas es la erramienta final del robot. Tiene forma redonda y una elevación circular en el medio para enganchar la tapa.
+
+Todo esto es lo que compone la garra. El movimiento de la garra es mas rapido de lo deseado por lo que en futuras fases se cambiará por hardware o software la velocidad de la garra.
+
+## Fases futuras
+Como hemos dicho antes, esta es la primera fase del proyecto y faltan muchas fases para llegar a la idea principal del proyecto. 
+
+La siguiente fase será centrarse en la electronica del robot y mejorar algunos aspectos de él como son las velocidades, el tamaño, o el centro de masas para que la herramienta final no esté nada inclinada. La intención es quitar toda la parte de Lego y utilizar otros materiales y circuitos como sustituto. Tambien añadir la parte del imán y el contenedor. 
+
+En la tercera fase entra la programación Establecer un control preciso de la garra que coja perfectamente la tapa con la basura, la transporte hasta el contenedor, se quite la tapa, caiga la basura y se devuelva la tapa a la papelera. 
+
+La cuarta fase es la implementación de las ruedas para que el robot se pueda mover por su entorno. Tambien añadirle sensores para que se localice en él, detecte las papeleras y pueda posicionarse correctamente frente a ellas.
+
+La quinta fase sería la programación. Crear un algoritmo de localización tanto global como local, detección de papeleras, esquivar transeuntesy obstáculos y en general saber relacionarse en un entorno cambiante y concurrido como son los hospitales, aeropuertos, centros comerciales... De forma que no dificulte el paso de la gente que pase por ahí.
+
+Por último hay que implementar un sistema en las basuras para que renueven la bolsa. Una idea es que tengan su propio rollo de bolsas y se implemente un mecanismo para que se ponga una nueva al quitar la antigua.
+
+Como se observa se trata de un proyecto de gran ambición pero con unos objetivos claros y un uso definido que puede llegar a ser muy útil para muchos centros.   
